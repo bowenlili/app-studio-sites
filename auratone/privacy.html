@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuraTone — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1c1917; background: #faf8f5; line-height: 1.65; }
+    h1 { font-size: 28px; margin-bottom: 6px; }
+    h2 { font-size: 19px; margin-top: 26px; }
+    .card { background: #fff; border: 1px solid #e7e2da; border-radius: 16px; padding: 20px 24px; margin: 18px 0; }
+    a { color: #8c6a3b; }
+    .muted { color: #78716c; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>AuraTone Privacy Policy</h1>
+  <p class="muted">Effective Date: December 9, 2026 · Developer: Jian Li · App: AuraTone (studio.auratone.app)</p>
+
+  <div class="card">
+    <h2>1. Portrait &amp; Face Data Disclosure</h2>
+    <p><strong>What data is collected:</strong> Only the single portrait photo you explicitly choose or capture when requesting an AI hairstyle, makeup, or personal color outfit simulation. AuraTone does not collect biometric identifiers, faceprints, or Face ID data, and does not perform facial recognition.</p>
+    <p><strong>Explicit Consent Before Upload:</strong> Before any portrait leaves your device, AuraTone presents an in-app consent dialog explaining where the photo is sent and how it is used. You may revoke consent at any time in <em>Settings → Privacy &amp; AI Data</em>.</p>
+    <p><strong>Third-Party AI Processing:</strong> When you initiate a try-on, your portrait is transmitted over HTTPS encryption through our Cloudflare Workers API gateway to our third-party AI inference provider (OpenAI via OpenRouter, configured with data-collection opt-out / zero-training API policies) solely to generate your requested styling preview.</p>
+    <p><strong>Zero Server Retention:</strong> Neither AuraTone nor our API gateway stores your original portrait photo or generated images on any server. Images exist only in transient memory for the duration of the single request and are immediately discarded upon response. We never sell your photos or use them to train AI models.</p>
+    <p><strong>Local Device Storage &amp; Deletion:</strong> Your saved looks and history are stored privately on your iPhone. You can permanently delete all local photos and reports with one tap in <em>Settings → Delete All Local Photos &amp; Reports</em>, or by uninstalling the app.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. Purchases, Subscriptions &amp; Credits</h2>
+    <p>All subscriptions and one-time credit packs are processed exclusively by Apple In-App Purchase (StoreKit 2). To prevent fraud and track your remaining credit balance, our backend verifies Apple's signed StoreKit transaction receipt and stores an anonymous device identifier, transaction ID, and credit balance in Cloudflare D1. We do not collect your name, email address, phone number, or payment card details.</p>
+  </div>
+
+  <div class="card">
+    <h2>3. No Ads, No Tracking, No Analytics SDKs</h2>
+    <p>AuraTone contains zero third-party advertising SDKs, zero cross-app tracking, and does not access your IDFA.</p>
+  </div>
+
+  <div class="card">
+    <h2>4. Aesthetic Guidance Only</h2>
+    <p>All hairstyle, makeup, and color recommendations are AI-generated visual styling references only and do not constitute medical, dermatological, or cosmetic surgical advice.</p>
+  </div>
+
+  <div class="card">
+    <h2>5. Contact Us</h2>
+    <p>For any privacy questions or data deletion inquiries, contact <a href="mailto:mcvenesgoertzen@gmail.com">mcvenesgoertzen@gmail.com</a>.</p>
+    <p><a href="./">← Back to Support</a></p>
+  </div>
+</body>
+</html>
