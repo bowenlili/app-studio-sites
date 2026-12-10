@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SoulPulse — Privacy Policy</title>
+  <style>
+    :root { --bg:#0f0a0e; --card:#1a1218; --border:#2e202b; --text:#f5eef2; --muted:#b8a5b0; --accent:#ff6b7a; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif; background:var(--bg); color:var(--text); line-height:1.7; }
+    .wrap { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
+    h1 { font-size:30px; margin-bottom:6px; }
+    h2 { font-size:19px; margin-top:28px; color:#fff; }
+    p, li { color:var(--muted); }
+    a { color:var(--accent); text-decoration:none; }
+    .meta { font-size:13px; color:#8f7b87; margin-bottom:24px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Privacy Policy — SoulPulse</h1>
+    <div class="meta">Effective Date: December 9, 2026 &middot; Bundle ID: studio.soulpulse.app</div>
+
+    <p>SoulPulse ("we", "our", or "the App") is built with privacy by design. This Privacy Policy explains what limited data is processed when you use SoulPulse and how your conversations are protected.</p>
+
+    <h2>1. Zero Cloud Storage of Chat Contents</h2>
+    <p>Your chat conversations with AI personas are stored <strong>locally on your iPhone</strong>. When you send a message, the text and recent local context are transmitted over encrypted HTTPS solely to generate an AI response and are <strong>immediately discarded on our servers after the response is returned</strong>. We do not archive or store your chat message text in our cloud database.</p>
+
+    <h2>2. Third-Party AI Processing (Zero Data Retention)</h2>
+    <p>To generate replies, message prompts are routed through our Cloudflare Workers backend to vetted AI model providers via OpenRouter configured with strict <strong>Zero Data Retention (ZDR)</strong> policies, meaning providers do not retain your prompts or use them to train AI models. Automated safety moderation filters also run before and after generation to block unsafe or illegal content.</p>
+
+    <h2>3. Minimal Operational &amp; Billing Data We Process</h2>
+    <p>To enforce free/paid message quotas, verify Apple In-App Purchases, and prevent automated abuse, we store only non-content operational records:</p>
+    <ul>
+      <li><strong>Anonymous Device Identifier:</strong> A randomly generated UUID stored in your iPhone Keychain (not linked to your name, email, phone number, or Apple ID).</li>
+      <li><strong>Hardware Integrity Verification:</strong> Apple App Attest cryptographic verification tokens to confirm requests originate from genuine iOS devices.</li>
+      <li><strong>Usage &amp; Purchase Records:</strong> Message counts, input/output character counts, token counts, approximate country code, request status/latency, and Apple StoreKit 2 signed transaction records for active subscriptions and non-expiring Message Packs. Operational request logs are automatically purged on a rolling 90-day schedule.</li>
+    </ul>
+
+    <h2>4. No Advertising Tracking or Data Sales</h2>
+    <p>SoulPulse contains <strong>no third-party advertising SDKs</strong>, does not access your IDFA, does not track you across other companies' apps or websites, and never sells your data.</p>
+
+    <h2>5. Age Requirement &amp; Safety</h2>
+    <p>SoulPulse is intended for users aged <strong>17 and older</strong>. All personas, portraits, and conversations are AI-generated virtual characters for entertainment and companionship. We strictly block sexually explicit content, illegal substances, self-harm, and minor safety violations.</p>
+
+    <h2>6. Your Controls &amp; Deletion</h2>
+    <p>You can clear any conversation, unmatch, or hide personas inside the App at any time, or uninstall the App to remove local chat history. For any privacy inquiry or deletion request, contact <a href="mailto:soulpulse.support@icloud.com">soulpulse.support@icloud.com</a>.</p>
+
+    <p style="margin-top:32px;"><a href="./index.html">&larr; Back to Support</a> &nbsp;&middot;&nbsp; <a href="./terms.html">Terms of Use</a></p>
+  </div>
+</body>
+</html>
