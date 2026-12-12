@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Pawsona</title>
+  <style>
+    :root { --paper:#FAF5EC; --card:#FFFDF9; --ink:#231915; --soft:#6B5B53; --coral:#D95D39; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--paper); color:var(--ink); line-height:1.7; }
+    .wrap { max-width:760px; margin:0 auto; padding:48px 20px 72px; }
+    .card { background:var(--card); border:2px solid var(--ink); border-radius:20px; padding:28px; box-shadow:0 4px 0 var(--ink); }
+    h1 { font-family:Georgia,serif; margin-top:0; }
+    h2 { margin-top:26px; font-size:19px; color:var(--coral); }
+    a { color:var(--coral); font-weight:700; }
+    .meta { color:var(--soft); font-size:14px; margin-bottom:20px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 12, 2026 &middot; App: Pawsona (studio.pawsona.app)</p>
+
+      <p>Pawsona respects your privacy. This Privacy Policy explains what information is processed when you use the Pawsona iOS app and how it is protected.</p>
+
+      <h2>1. Explicit Consent Before Any AI Photo Upload</h2>
+      <p>Built-in sample cards and sample preview mode run 100% locally on your device without uploading any images. Before Pawsona uploads a photo of your own pet to generate a personality card or custom illustrated portrait, the app presents a clear consent screen and requires your explicit permission. You may revoke this consent anytime in Settings.</p>
+
+      <h2>2. What Data Is Processed</h2>
+      <ul>
+        <li><strong>Pet Photos &amp; Quiz Selections:</strong> When you initiate an AI card or portrait generation, your chosen pet photo, optional pet nickname, and selected multiple-choice quiz tags are transmitted over HTTPS to our cloud API gateway solely to produce your requested character card and illustrated portrait.</li>
+        <li><strong>Anonymous Buyer / Device Identifier &amp; Purchase Receipts:</strong> To fulfill and verify one-time App Store consumable credit packs (and prevent duplicate charges or fraud), Pawsona generates a random, app-scoped identifier stored in your device Keychain and verifies Apple StoreKit 2 cryptographic purchase receipts.</li>
+        <li><strong>No Account Required &amp; No Tracking:</strong> Pawsona does not require user registration, does not collect your name, email, location, or contacts, does not use third-party ad SDKs, and does not track you across other apps or websites.</li>
+      </ul>
+
+      <h2>3. Third-Party AI Service Providers &amp; Retention</h2>
+      <p>Pawsona routes real-time generation requests through Cloudflare Workers to our upstream AI gateway (OpenRouter / OpenAI) strictly to fulfill your requested card text and illustrated portrait. Pawsona does <strong>not</strong> store your uploaded pet photos on our own servers; generated cards and portraits are saved locally on your iPhone and can be deleted anytime inside the app. Upstream API processing is governed by OpenRouter and OpenAI API data-handling policies (API requests are not used by OpenAI to train models by default).</p>
+
+      <h2>4. Photos &amp; Camera Permissions</h2>
+      <p>Camera and Photo Library access are used strictly when you choose to take a pet photo, pick an existing photo, or save your finished character card to your Photos library.</p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>Pawsona does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+      <h2>6. Contact &amp; Data Deletion</h2>
+      <p>You can delete all locally saved cards directly inside Pawsona or by uninstalling the app. For any privacy questions, contact <a href="mailto:support.pawsona@outlook.com">support.pawsona@outlook.com</a>.</p>
+      <p><a href="./">&larr; Back to Pawsona Support</a></p>
+    </div>
+  </div>
+</body>
+</html>
