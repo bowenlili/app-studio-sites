@@ -18,17 +18,27 @@
 <body>
   <div class="wrap">
     <h1>Privacy Policy — SoulPulse</h1>
-    <div class="meta">Effective Date: December 9, 2026 &middot; Bundle ID: studio.soulpulse.app</div>
+    <div class="meta">Effective Date: December 12, 2026 &middot; Bundle ID: studio.soulpulse.app</div>
 
     <p>SoulPulse ("we", "our", or "the App") is built with privacy by design. This Privacy Policy explains what limited data is processed when you use SoulPulse and how your conversations are protected.</p>
 
     <h2>1. Zero Cloud Storage of Chat Contents</h2>
-    <p>Your chat conversations with AI personas are stored <strong>locally on your iPhone</strong>. When you send a message, the text and recent local context are transmitted over encrypted HTTPS solely to generate an AI response and are <strong>immediately discarded on our servers after the response is returned</strong>. We do not archive or store your chat message text in our cloud database.</p>
+    <p>Your chat conversations with AI personas are stored <strong>locally on your iPhone</strong>. When you send a message, the text and recent local context are transmitted over encrypted HTTPS solely to generate an AI response and are <strong>immediately discarded on our servers after the response is returned</strong>. We do not archive or store your chat message text in our cloud database. The only exception is an AI reply you choose to report (see Section 3).</p>
 
-    <h2>2. Third-Party AI Processing (Zero Data Retention)</h2>
-    <p>To generate replies, message prompts are routed through our Cloudflare Workers backend to vetted AI model providers via OpenRouter configured with strict <strong>Zero Data Retention (ZDR)</strong> policies, meaning providers do not retain your prompts or use them to train AI models. Automated safety moderation filters also run before and after generation to block unsafe or illegal content.</p>
+    <h2>2. Who Receives Your Chat Content (Third-Party AI Processing)</h2>
+    <p>Before your first message, the App asks for your permission. <strong>Nothing you type is sent until you tap Agree.</strong> After that, each time you send a message, your message and recent conversation context are sent to these services, in this order, solely to generate the reply:</p>
+    <ul>
+      <li><strong>SoulPulse Cloud on Cloudflare Workers</strong> (Cloudflare, Inc.) — our backend, which applies automated safety moderation and forwards the request.</li>
+      <li><strong>OpenRouter</strong> (OpenRouter, Inc.) — an AI routing service that passes the request to the model below. Our account is configured for Zero Data Retention and to refuse providers that collect data.</li>
+      <li><strong>Anthropic Claude</strong> (model: Claude Haiku 5.5, by Anthropic PBC), hosted on <strong>Google Cloud Vertex AI</strong> (Google LLC) or <strong>Amazon Bedrock</strong> (Amazon Web Services, Inc.). The same model also writes the short memory notes (e.g. "likes hiking") that are stored on your iPhone.</li>
+      <li><strong>Cloudflare Workers AI</strong> — turns those short memory notes into numeric vectors so your iPhone can recall relevant topics. The vectors are returned to your device and not stored by us.</li>
+    </ul>
+    <p>These providers process the content only to produce the response, do not retain your prompts, and do not use them to train AI models. Automated safety moderation filters run before and after generation to block unsafe or illegal content. You can withdraw consent by not sending further messages and deleting your conversations.</p>
 
-    <h2>3. Minimal Operational &amp; Billing Data We Process</h2>
+    <h2>3. Reporting an AI Reply</h2>
+    <p>Long-press any AI reply and tap <strong>Report this reply</strong>. When you do, we store <strong>only that one AI reply</strong>, the reason you selected, the persona ID, your anonymous device identifier and the app version, so a human can review it and adjust the character. Your own messages are never included. Reports are deleted automatically after 180 days.</p>
+
+    <h2>4. Minimal Operational &amp; Billing Data We Process</h2>
     <p>To enforce free/paid message quotas, verify Apple In-App Purchases, and prevent automated abuse, we store only non-content operational records:</p>
     <ul>
       <li><strong>Anonymous Device Identifier:</strong> A randomly generated UUID stored in your iPhone Keychain (not linked to your name, email, phone number, or Apple ID).</li>
@@ -36,14 +46,14 @@
       <li><strong>Usage &amp; Purchase Records:</strong> Message counts, input/output character counts, token counts, approximate country code, request status/latency, and Apple StoreKit 2 signed transaction records for active subscriptions and non-expiring Message Packs. Operational request logs are automatically purged on a rolling 90-day schedule.</li>
     </ul>
 
-    <h2>4. No Advertising Tracking or Data Sales</h2>
+    <h2>5. No Advertising Tracking or Data Sales</h2>
     <p>SoulPulse contains <strong>no third-party advertising SDKs</strong>, does not access your IDFA, does not track you across other companies' apps or websites, and never sells your data.</p>
 
-    <h2>5. Age Requirement &amp; Safety</h2>
-    <p>SoulPulse is intended for users aged <strong>17 and older</strong>. All personas, portraits, and conversations are AI-generated virtual characters for entertainment and companionship. We strictly block sexually explicit content, illegal substances, self-harm, and minor safety violations.</p>
+    <h2>6. Age Requirement &amp; Safety</h2>
+    <p>SoulPulse is intended for adults aged <strong>18 and older</strong>. All personas, portraits, and conversations are AI-generated virtual characters for entertainment and companionship. We strictly block sexually explicit content, illegal substances, self-harm, and minor safety violations.</p>
 
-    <h2>6. Your Controls &amp; Deletion</h2>
-    <p>You can clear any conversation, unmatch, or hide personas inside the App at any time, or uninstall the App to remove local chat history. For any privacy inquiry or deletion request, contact <a href="mailto:soulpulse.support@icloud.com">soulpulse.support@icloud.com</a>.</p>
+    <h2>7. Your Controls &amp; Deletion</h2>
+    <p>You can clear any conversation, unmatch, report an AI reply, or hide personas inside the App at any time, or uninstall the App to remove local chat history. For any privacy inquiry or deletion request, contact <a href="mailto:soulpulse.support@icloud.com">soulpulse.support@icloud.com</a>.</p>
 
     <p style="margin-top:32px;"><a href="./index.html">&larr; Back to Support</a> &nbsp;&middot;&nbsp; <a href="./terms.html">Terms of Use</a></p>
   </div>
